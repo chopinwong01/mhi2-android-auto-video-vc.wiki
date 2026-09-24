@@ -1,7 +1,7 @@
 # Configuration Reference
 
 The complete commented template is
-[`scripts/gal_dualscreen.conf.example`](https://github.com/chopinwong01/mhi2-android-auto-video-vc/blob/main/scripts/gal_dualscreen.conf.example).
+[`scripts/gal_dualscreen.conf.example`](../scripts/gal_dualscreen.conf.example).
 This page groups settings by their operational meaning. Unknown or experimental
 keys should remain unset until a bounded test requires them.
 

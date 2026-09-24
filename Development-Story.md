@@ -569,7 +569,7 @@ archive are unavailable. The minimum evidence bundle is:
 | DMDT before/after observations plus center/Cockpit outcome | Separates route state from visual state. |
 | Explicit negative result and rollback observation | Makes failures useful and proves recovery. |
 
-Use the case template in [Test Methodology](Test-Methodology). The public
+Use the case template in [Test Methodology](Test-Methodology.md). The public
 wiki intentionally records the method and conclusions, not raw personal
 messages, private captures, vehicle identifiers, or large proprietary binary
 material.

@@ -1,7 +1,7 @@
 # Engineering Reference
 
 This page records current tested behavior. It complements the explanatory
-[Architecture Deep Dive](Architecture-Deep-Dive) with details that are easy
+[Architecture Deep Dive](Architecture-Deep-Dive.md) with details that are easy
 to lose during iterative reverse engineering.
 
 ## Car-tested reference profile
